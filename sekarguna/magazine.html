@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magazine | Sekarguna</title>
+  <link rel="stylesheet" href="css/magazine.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="https://www.sekarguna.co.id/cms/assets/images/logo.svg" alt="Sekarguna Logo" />
+
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="magazine.html" class="active">Magazine</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Hamburger -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEN ISI MAGAZINE -->
+  <main>
+    <section class="magazine-hero">
+      <h1>Magazine</h1>
+      <p>Kumpulan artikel & insight Sekarguna</p>
+    </section>
+    <!-- MAGAZINE CONTENT -->
+<section class="magazine-content">
+
+  <!-- FEATURED ARTICLE -->
+  <div class="featured-article">
+    <div class="featured-image">
+      <img src="assets/magazine/featured.jpg" alt="Featured Article">
+      <!-- NOTE:
+           - Ganti featured.jpg dengan gambar utama
+           - Rekomendasi ukuran: 1200x600
+      -->
+    </div>
+
+    <div class="featured-text">
+      <span class="category">Insight</span>
+      <h2>Judul Artikel Utama Magazine</h2>
+      <p>
+        Ringkasan singkat artikel utama. Isi bebas sesuai kebutuhan,
+        maksimal 2–3 baris biar rapi dan elegan.
+      </p>
+      <a href="article.html" class="read-more">Read More →</a>
+    </div>
+  </div>
+
+  <!-- LIST ARTICLE -->
+  <div class="article-grid">
+
+    <!-- CARD -->
+    <article class="article-card">
+      <img src="assets/magazine/img1.jpg" alt="Article 1">
+      <!-- NOTE:
+           - Ukuran ideal gambar: 600x400
+           - Semua gambar auto crop via CSS
+      -->
+      <div class="article-body">
+        <span class="category">News</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img2.jpg" alt="Article 2">
+      <div class="article-body">
+        <span class="category">Update</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img3.jpg" alt="Article 3">
+      <div class="article-body">
+        <span class="category">Insight</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img2.jpg" alt="Article 2">
+      <div class="article-body">
+        <span class="category">Update</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img3.jpg" alt="Article 3">
+      <div class="article-body">
+        <span class="category">Insight</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img2.jpg" alt="Article 2">
+      <div class="article-body">
+        <span class="category">Update</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img3.jpg" alt="Article 3">
+      <div class="article-body">
+        <span class="category">Insight</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img2.jpg" alt="Article 2">
+      <div class="article-body">
+        <span class="category">Update</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <img src="assets/magazine/img3.jpg" alt="Article 3">
+      <div class="article-body">
+        <span class="category">Insight</span>
+        <h3>Judul Artikel Magazine</h3>
+        <p>Deskripsi singkat artikel, maksimal 2 baris biar konsisten.</p>
+        <a href="article.html">Read More</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+    
+
+
+  </main>
+  
+
+  <!-- JS kecil buat hamburger -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

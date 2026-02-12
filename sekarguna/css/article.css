@@ -1,0 +1,138 @@
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+  background-color: #004D41; /* NOTE: ganti warna hijau di sini */
+  width: 100%;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* LOGO */
+.logo img {
+  height: 40px;
+  width: auto;
+
+  /* NOTE:
+     - Ubah height buat gede/kecil logo
+     - width auto biar proporsional
+  */
+}
+
+/* MENU DESKTOP */
+.nav-menu {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-menu a.active::after,
+.nav-menu a:hover::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ffffff;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #ffffff;
+  transition: 0.3s;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+  .nav-menu {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background-color: #1f7a4d;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+
+    display: none;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+.back {
+  text-decoration: none;
+  color: #2fa84f;
+  font-size: 14px;
+}
+
+.article-wrap {
+  max-width: 800px;
+  margin: auto;
+}
+
+.article-meta {
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.article-image {
+  width: 100%;
+  height: 300px;
+  background: #ccc;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
